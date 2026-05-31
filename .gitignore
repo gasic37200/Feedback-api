@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+portfolio-feedback-75012-firebase-adminsdk-fbsvc-a889104de5.json
+*-firebase-adminsdk-*.json
+
+.idea/
